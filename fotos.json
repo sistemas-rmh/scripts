@@ -1,0 +1,235 @@
+{
+    "propertyId": "64623d9d68272b00486186f4",
+    "photos": [
+        {
+            "_id": "675d41e13b71c2c4b53defbc",
+            "source": "https://guesty-listing-images.s3.amazonaws.com/production/original_30146637_1255608350.jpg",
+            "original": "https://assets.guesty.com/image/upload/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-xuaTY",
+            "thumbnail": "https://assets.guesty.com/image/upload/t_default_thumb/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-xuaTY",
+            "caption": "",
+            "index": 0,
+            "createdAt": "2024-12-14T08:29:21.028Z",
+            "updatedAt": "2024-12-14T08:29:21.028Z"
+        },
+        {
+            "_id": "675d41e13b71c2c4b53df1d4",
+            "source": "https://guesty-listing-images.s3.amazonaws.com/production/original_30146637_1255608361.jpg",
+            "original": "https://assets.guesty.com/image/upload/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-5h5SR",
+            "thumbnail": "https://assets.guesty.com/image/upload/t_default_thumb/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-5h5SR",
+            "caption": "",
+            "index": 1,
+            "createdAt": "2024-12-14T08:29:21.816Z",
+            "updatedAt": "2024-12-14T08:29:21.816Z"
+        },
+        {
+            "_id": "675d41e23b71c2c4b53df23c",
+            "source": "https://guesty-listing-images.s3.amazonaws.com/production/original_30146637_1255608378.jpg",
+            "original": "https://assets.guesty.com/image/upload/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-grbKh",
+            "thumbnail": "https://assets.guesty.com/image/upload/t_default_thumb/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-grbKh",
+            "caption": "",
+            "index": 2,
+            "createdAt": "2024-12-14T08:29:22.080Z",
+            "updatedAt": "2024-12-14T08:29:22.080Z"
+        },
+        {
+            "_id": "675d41e23b71c2c4b53df2a8",
+            "source": "https://guesty-listing-images.s3.amazonaws.com/production/original_30146637_1255608389.jpg",
+            "original": "https://assets.guesty.com/image/upload/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-53i1j",
+            "thumbnail": "https://assets.guesty.com/image/upload/t_default_thumb/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-53i1j",
+            "caption": "",
+            "index": 3,
+            "createdAt": "2024-12-14T08:29:22.312Z",
+            "updatedAt": "2024-12-14T08:29:22.312Z"
+        },
+        {
+            "_id": "675d41e23b71c2c4b53df336",
+            "source": "https://guesty-listing-images.s3.amazonaws.com/production/original_30146637_1255608405.jpg",
+            "original": "https://assets.guesty.com/image/upload/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-ai5xO",
+            "thumbnail": "https://assets.guesty.com/image/upload/t_default_thumb/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-ai5xO",
+            "caption": "",
+            "index": 4,
+            "createdAt": "2024-12-14T08:29:22.541Z",
+            "updatedAt": "2024-12-14T08:29:22.541Z"
+        },
+        {
+            "_id": "675d41e23b71c2c4b53df3c1",
+            "source": "https://guesty-listing-images.s3.amazonaws.com/production/original_30146637_1255608410.jpg",
+            "original": "https://assets.guesty.com/image/upload/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-i5Jf7",
+            "thumbnail": "https://assets.guesty.com/image/upload/t_default_thumb/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-i5Jf7",
+            "caption": "",
+            "index": 5,
+            "createdAt": "2024-12-14T08:29:22.769Z",
+            "updatedAt": "2024-12-14T08:29:22.769Z"
+        },
+        {
+            "_id": "675d41e23b71c2c4b53df42e",
+            "source": "https://guesty-listing-images.s3.amazonaws.com/production/original_30146637_1255608416.jpg",
+            "original": "https://assets.guesty.com/image/upload/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-qHXM5",
+            "thumbnail": "https://assets.guesty.com/image/upload/t_default_thumb/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-qHXM5",
+            "caption": "",
+            "index": 6,
+            "createdAt": "2024-12-14T08:29:22.996Z",
+            "updatedAt": "2024-12-14T08:29:22.996Z"
+        },
+        {
+            "_id": "675d41e33b71c2c4b53df476",
+            "source": "https://guesty-listing-images.s3.amazonaws.com/production/original_30146637_1255608425.jpg",
+            "original": "https://assets.guesty.com/image/upload/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-ocYng",
+            "thumbnail": "https://assets.guesty.com/image/upload/t_default_thumb/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-ocYng",
+            "caption": "",
+            "index": 7,
+            "createdAt": "2024-12-14T08:29:23.192Z",
+            "updatedAt": "2024-12-14T08:29:23.192Z"
+        },
+        {
+            "_id": "675d41e33b71c2c4b53df528",
+            "source": "https://guesty-listing-images.s3.amazonaws.com/production/original_30146637_1255608436.jpg",
+            "original": "https://assets.guesty.com/image/upload/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-SK7wV",
+            "thumbnail": "https://assets.guesty.com/image/upload/t_default_thumb/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-SK7wV",
+            "caption": "",
+            "index": 8,
+            "createdAt": "2024-12-14T08:29:23.439Z",
+            "updatedAt": "2024-12-14T08:29:23.439Z"
+        },
+        {
+            "_id": "675d41e33b71c2c4b53df5d6",
+            "source": "https://guesty-listing-images.s3.amazonaws.com/production/original_30146637_1255608439.jpg",
+            "original": "https://assets.guesty.com/image/upload/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-Jx737",
+            "thumbnail": "https://assets.guesty.com/image/upload/t_default_thumb/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-Jx737",
+            "caption": "",
+            "index": 9,
+            "createdAt": "2024-12-14T08:29:23.746Z",
+            "updatedAt": "2024-12-14T08:29:23.746Z"
+        },
+        {
+            "_id": "675d41e43b71c2c4b53df6c9",
+            "source": "https://guesty-listing-images.s3.amazonaws.com/production/original_30146637_1255608447.jpg",
+            "original": "https://assets.guesty.com/image/upload/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-d4QaV",
+            "thumbnail": "https://assets.guesty.com/image/upload/t_default_thumb/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-d4QaV",
+            "caption": "",
+            "index": 10,
+            "createdAt": "2024-12-14T08:29:24.168Z",
+            "updatedAt": "2024-12-14T08:29:24.168Z"
+        },
+        {
+            "_id": "675d41e43b71c2c4b53df720",
+            "source": "https://guesty-listing-images.s3.amazonaws.com/production/original_30146637_1255608456.jpg",
+            "original": "https://assets.guesty.com/image/upload/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-enzpl",
+            "thumbnail": "https://assets.guesty.com/image/upload/t_default_thumb/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-enzpl",
+            "caption": "",
+            "index": 11,
+            "createdAt": "2024-12-14T08:29:24.385Z",
+            "updatedAt": "2024-12-14T08:29:24.385Z"
+        },
+        {
+            "_id": "675d41e43b71c2c4b53df79d",
+            "source": "https://guesty-listing-images.s3.amazonaws.com/production/original_30146637_1255608461.jpg",
+            "original": "https://assets.guesty.com/image/upload/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-hzZuR",
+            "thumbnail": "https://assets.guesty.com/image/upload/t_default_thumb/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-hzZuR",
+            "caption": "",
+            "index": 12,
+            "createdAt": "2024-12-14T08:29:24.544Z",
+            "updatedAt": "2024-12-14T08:29:24.544Z"
+        },
+        {
+            "_id": "675d41e43b71c2c4b53df80a",
+            "source": "https://guesty-listing-images.s3.amazonaws.com/production/original_30146637_1255608466.jpg",
+            "original": "https://assets.guesty.com/image/upload/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-dGZ4m",
+            "thumbnail": "https://assets.guesty.com/image/upload/t_default_thumb/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-dGZ4m",
+            "caption": "",
+            "index": 13,
+            "createdAt": "2024-12-14T08:29:24.767Z",
+            "updatedAt": "2024-12-14T08:29:24.767Z"
+        },
+        {
+            "_id": "675d41e43b71c2c4b53df849",
+            "source": "https://guesty-listing-images.s3.amazonaws.com/production/original_30146637_1255608473.jpg",
+            "original": "https://assets.guesty.com/image/upload/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-VDySP",
+            "thumbnail": "https://assets.guesty.com/image/upload/t_default_thumb/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-VDySP",
+            "caption": "",
+            "index": 14,
+            "createdAt": "2024-12-14T08:29:24.968Z",
+            "updatedAt": "2024-12-14T08:29:24.968Z"
+        },
+        {
+            "_id": "675d41e53b71c2c4b53df8e7",
+            "source": "https://guesty-listing-images.s3.amazonaws.com/production/original_30146637_1255608479.jpg",
+            "original": "https://assets.guesty.com/image/upload/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-vdFRG",
+            "thumbnail": "https://assets.guesty.com/image/upload/t_default_thumb/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-vdFRG",
+            "caption": "",
+            "index": 15,
+            "createdAt": "2024-12-14T08:29:25.173Z",
+            "updatedAt": "2024-12-14T08:29:25.173Z"
+        },
+        {
+            "_id": "675d41e53b71c2c4b53df937",
+            "source": "https://guesty-listing-images.s3.amazonaws.com/production/original_30146637_1255608487.jpg",
+            "original": "https://assets.guesty.com/image/upload/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-zo0Ku",
+            "thumbnail": "https://assets.guesty.com/image/upload/t_default_thumb/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-zo0Ku",
+            "caption": "",
+            "index": 16,
+            "createdAt": "2024-12-14T08:29:25.323Z",
+            "updatedAt": "2024-12-14T08:29:25.323Z"
+        },
+        {
+            "_id": "675d41e53b71c2c4b53df992",
+            "source": "https://guesty-listing-images.s3.amazonaws.com/production/original_30146637_1255608498.jpg",
+            "original": "https://assets.guesty.com/image/upload/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-TrSDE",
+            "thumbnail": "https://assets.guesty.com/image/upload/t_default_thumb/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-TrSDE",
+            "caption": "",
+            "index": 17,
+            "createdAt": "2024-12-14T08:29:25.485Z",
+            "updatedAt": "2024-12-14T08:29:25.485Z"
+        },
+        {
+            "_id": "675d41e53b71c2c4b53dfa35",
+            "source": "https://guesty-listing-images.s3.amazonaws.com/production/original_30146637_1255608504.jpg",
+            "original": "https://assets.guesty.com/image/upload/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-sy3Lt",
+            "thumbnail": "https://assets.guesty.com/image/upload/t_default_thumb/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-sy3Lt",
+            "caption": "",
+            "index": 18,
+            "createdAt": "2024-12-14T08:29:25.693Z",
+            "updatedAt": "2024-12-14T08:29:25.693Z"
+        },
+        {
+            "_id": "675d41e53b71c2c4b53dfa75",
+            "source": "https://guesty-listing-images.s3.amazonaws.com/production/original_30146637_1255608508.jpg",
+            "original": "https://assets.guesty.com/image/upload/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-wECth",
+            "thumbnail": "https://assets.guesty.com/image/upload/t_default_thumb/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-wECth",
+            "caption": "",
+            "index": 19,
+            "createdAt": "2024-12-14T08:29:25.852Z",
+            "updatedAt": "2024-12-14T08:29:25.852Z"
+        },
+        {
+            "_id": "675d41e63b71c2c4b53dfb27",
+            "source": "https://guesty-listing-images.s3.amazonaws.com/production/original_30146637_1255608517.jpg",
+            "original": "https://assets.guesty.com/image/upload/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-_rV7Q",
+            "thumbnail": "https://assets.guesty.com/image/upload/t_default_thumb/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-_rV7Q",
+            "caption": "",
+            "index": 20,
+            "createdAt": "2024-12-14T08:29:26.103Z",
+            "updatedAt": "2024-12-14T08:29:26.103Z"
+        },
+        {
+            "_id": "675d41e63b71c2c4b53dfb61",
+            "source": "https://guesty-listing-images.s3.amazonaws.com/production/original_30146637_1255608519.jpg",
+            "original": "https://assets.guesty.com/image/upload/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-XKSnc",
+            "thumbnail": "https://assets.guesty.com/image/upload/t_default_thumb/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-XKSnc",
+            "caption": "",
+            "index": 21,
+            "createdAt": "2024-12-14T08:29:26.318Z",
+            "updatedAt": "2024-12-14T08:29:26.318Z"
+        },
+        {
+            "_id": "675d41e63b71c2c4b53dfbc1",
+            "source": "https://guesty-listing-images.s3.amazonaws.com/production/original_30146637_1255608525.jpg",
+            "original": "https://assets.guesty.com/image/upload/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-2tXCM",
+            "thumbnail": "https://assets.guesty.com/image/upload/t_default_thumb/listing_images_s3/production/property-photos/37f0d9d6006cd2c39d417a885ab334856185c283049fda90/64623d9d68272b00486186f4/original_3014663-2tXCM",
+            "caption": "",
+            "index": 22,
+            "createdAt": "2024-12-14T08:29:26.566Z",
+            "updatedAt": "2024-12-14T08:29:26.566Z"
+        }
+    ]
+}
